@@ -1,2 +1,10 @@
-# learncraft-downloads
-APK downloads for LearnCraft and Blade Knights kids learning games
+# הורדות: למידה בקראפט + אבירי הלהב
+
+| משחק | מקצוע | הורדה |
+|---|---|---|
+| למידה בקראפט 1.2 | עברית + אנגלית | [learncraft.apk](https://github.com/Idoc441/learncraft-downloads/raw/main/learncraft.apk) |
+| אבירי הלהב | חשבון | [blades.apk](https://github.com/Idoc441/learncraft-downloads/raw/main/blades.apk) |
+
+אתר, הרשמה ודוחות להורים: https://learncraft-401db.web.app
+
+התקנה באנדרואיד: מורידים בטלפון, פותחים את הקובץ ומאשרים "התקנה ממקור לא ידוע" פעם אחת.
