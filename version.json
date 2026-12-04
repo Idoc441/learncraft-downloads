@@ -6,9 +6,9 @@
   "sha256": "f04ed13e983019b07af6a61149f345e2ceb6fd3652c0b04351334a335b0519b9"
  },
  "blades": {
-  "code": 27,
-  "name": "2.7",
+  "code": 28,
+  "name": "2.8",
   "url": "https://github.com/Idoc441/learncraft-downloads/raw/main/blades.apk",
-  "sha256": "4dfe40558d4cdd914ce2012afe0286942a4fa77637cbba78461a8c58e1c342fd"
+  "sha256": "f429b494cb044227d6a0500d7999781ccaa7147aefcc60cb8a22b8598fd7efe8"
  }
 }
