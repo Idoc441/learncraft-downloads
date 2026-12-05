@@ -3,7 +3,7 @@
 | משחק | מקצוע | הורדה |
 |---|---|---|
 | למידה בקראפט 2.5 | עברית + אנגלית | [learncraft.apk](https://github.com/Idoc441/learncraft-downloads/raw/main/learncraft.apk) |
-| אבירי הלהב 3.3 | חשבון | [blades.apk](https://github.com/Idoc441/learncraft-downloads/raw/main/blades.apk) |
+| אבירי הלהב 3.4 | חשבון | [blades.apk](https://github.com/Idoc441/learncraft-downloads/raw/main/blades.apk) |
 
 אתר, הרשמה ודוחות להורים: https://dashboostcraft.web.app
 
