@@ -1,14 +1,14 @@
 {
  "learncraft": {
-  "code": 18,
-  "name": "2.6.1",
+  "code": 19,
+  "name": "2.6.2",
   "url": "https://github.com/Idoc441/learncraft-downloads/raw/main/learncraft.apk",
-  "sha256": "bf381625bfd69d34ffd23d1c0b7bc72b1047dd0f123da2c08b4d6d7d08337d97"
+  "sha256": "b41dfeebca102002d2bb4a9f05b473d5f58d01f82649f90df598a726b2a5f6dc"
  },
  "blades": {
-  "code": 35,
-  "name": "3.4",
+  "code": 36,
+  "name": "3.5",
   "url": "https://github.com/Idoc441/learncraft-downloads/raw/main/blades.apk",
-  "sha256": "5bc3f567388e11199a155319a476a2cd238b8d310045521d77e852a9bbae66d3"
+  "sha256": "e40dd59575e88aa2ac0e94c0d2c3284b1e54d1ff758c3e048b804cf2d45978d0"
  }
 }
